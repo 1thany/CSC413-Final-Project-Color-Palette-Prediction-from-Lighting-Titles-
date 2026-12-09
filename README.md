@@ -1,0 +1,1 @@
+# CSC413-Final-Project-Color-Palette-Prediction-from-Lighting-Titles-
